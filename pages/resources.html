@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resources | Octavio Lorenzo Coaching</title>
+  <meta name="description" content="Books, tools, and resources that have sparked transformation in Octavio's life and the lives of his clients. Includes the free Agency and Self-Efficacy Assessment." />
+  <link rel="stylesheet" href="../css/main.css" />
+  <style>
+    .assessment-banner {
+      background: linear-gradient(135deg, rgba(200,150,12,0.12), rgba(204,30,30,0.06));
+      border: 1px solid rgba(200,150,12,0.3);
+      border-radius: var(--radius);
+      padding: 3rem;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 3rem;
+      align-items: center;
+      margin-bottom: 5rem;
+    }
+    .assessment-banner h2 {
+      font-family: var(--font-head);
+      font-weight: 800;
+      font-size: 1.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.75rem;
+    }
+    .assessment-banner p { color: var(--white-dim); font-size: 1rem; max-width: 480px; line-height: 1.7; }
+    .book-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .book-card {
+      background: var(--black-soft);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: var(--radius);
+      padding: 2rem;
+      transition: all var(--transition);
+    }
+    .book-card:hover {
+      border-color: rgba(204,30,30,0.25);
+      transform: translateY(-3px);
+    }
+    .book-category {
+      font-family: var(--font-head);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+    .book-card h3 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.3rem;
+    }
+    .book-author {
+      font-size: 0.85rem;
+      color: var(--white-dim);
+      margin-bottom: 1rem;
+    }
+    .book-note {
+      font-size: 0.9rem;
+      color: var(--white-dim);
+      line-height: 1.65;
+      font-style: italic;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    @media (max-width: 700px) {
+      .assessment-banner { grid-template-columns: 1fr; gap: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="../index.html" class="nav__logo">
+      <img src="../images/logo-black.jpg" alt="Octavio Lorenzo Coaching" />
+    </a>
+    <ul class="nav__links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="coaching.html">Coaching</a></li>
+      <li><a href="veterans.html">Veterans</a></li>
+      <li><a href="resources.html" class="active">Resources</a></li>
+      <li><a href="book.html" class="nav__cta">Book a Call</a></li>
+    </ul>
+    <button class="nav__hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<nav class="nav__mobile">
+  <a href="../index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="coaching.html">Coaching</a>
+  <a href="veterans.html">Veterans</a>
+  <a href="resources.html">Resources</a>
+  <a href="book.html">Book a Call</a>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <span class="label">The Resource Well</span>
+    <h1 class="display-lg" style="margin-top:0.75rem;">Fuel Your<br><span style="color:var(--red);">Journey</span></h1>
+    <p class="body-lg" style="color:var(--white-dim);max-width:560px;margin:1.25rem auto 0;">Books, tools, and resources that have sparked real transformation in my life and the lives of my clients. Take what you need and let it fuel your own journey.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+    <!-- Assessment Banner -->
+    <div class="assessment-banner fade-up">
+      <div>
+        <span class="label" style="margin-bottom:0.75rem;display:block;">Free Assessment</span>
+        <h2>Where Are You on the Agency &amp; Self-Efficacy Scale?</h2>
+        <p>Most men know something needs to change. Fewer know exactly where they're stuck. This free, research-backed assessment gives you a clear picture of your current level of agency and self-efficacy, the two psychological drivers that determine whether you act on your goals or stay locked in the same patterns. Takes less than 10 minutes. You'll get your results immediately.</p>
+      </div>
+      <div>
+        <a href="https://reachfitlife2051.github.io/reach-fit-assessments/agency-selfefficacy-assessment.html" target="_blank" rel="noopener" class="btn btn--gold btn--lg" style="white-space:nowrap;">Take the Free Assessment</a>
+      </div>
+    </div>
+
+    <!-- Books Section -->
+    <div class="section-header">
+      <span class="label">Recommended Reading</span>
+      <h2 class="display-md">Books That Have Shaped<br>My Coaching</h2>
+      <p style="color:var(--white-dim);font-size:1rem;max-width:560px;margin-top:0.75rem;">Every book on this list is something I've read, applied, and seen make a difference in my clients' lives. These aren't recommendations I pulled from a bestseller list. They're tools I actually use.</p>
+    </div>
+
+    <div class="book-grid">
+      <div class="book-card fade-up">
+        <div class="book-category">The Foundation</div>
+        <h3>Activate Your Heroic Potential</h3>
+        <p class="book-author">Brian Johnson</p>
+        <p class="book-note">The book I recommend to every client before we even start. Brian Johnson has synthesized the best of ancient wisdom and modern science into a practical framework for living at your best. This is the engine behind everything I do as a Heroic Coach.</p>
+      </div>
+      <div class="book-card fade-up">
+        <div class="book-category">Stoicism</div>
+        <h3>Meditations</h3>
+        <p class="book-author">Marcus Aurelius</p>
+        <p class="book-note">The personal journal of a Roman emperor writing to himself about how to live. Two thousand years old and still the clearest manual for showing up with integrity under pressure. I return to it constantly.</p>
+      </div>
+      <div class="book-card fade-up">
+        <div class="book-category">Stoicism</div>
+        <h3>Enchiridion</h3>
+        <p class="book-author">Epictetus</p>
+        <p class="book-note">Short, direct, no filler. Epictetus was a former slave who became one of history's greatest philosophers. His core teaching: focus only on what you control. That one principle, fully applied, changes everything.</p>
+      </div>
+      <div class="book-card fade-up">
+        <div class="book-category">Identity & Habits</div>
+        <h3>No More Mr. Nice Guy</h3>
+        <p class="book-author">Robert Glover</p>
+        <p class="book-note">One of the most important books a man can read. If you've spent your life seeking approval, avoiding conflict, or hiding your real needs, this book names what's happening and gives you a path out. I've seen it shift men in one reading.</p>
+      </div>
+      <div class="book-card fade-up">
+        <div class="book-category">Performance</div>
+        <h3>The Obstacle Is the Way</h3>
+        <p class="book-author">Ryan Holiday</p>
+        <p class="book-note">The modern Stoic playbook for turning adversity into advantage. Holiday writes for men who want practical philosophy, not lectures. This book belongs on every leader's shelf.</p>
+      </div>
+      <div class="book-card fade-up">
+        <div class="book-category">Psychology</div>
+        <h3>The Body Keeps the Score</h3>
+        <p class="book-author">Bessel van der Kolk</p>
+        <p class="book-note">Essential reading for anyone working through trauma, or anyone coaching someone who is. Van der Kolk explains how trauma lives in the body and what it takes to actually heal. This is required reading for the men in my trauma-informed programs.</p>
+      </div>
+      <div class="book-card fade-up">
+        <div class="book-category">Identity</div>
+        <h3>Man's Search for Meaning</h3>
+        <p class="book-author">Viktor Frankl</p>
+        <p class="book-note">A Holocaust survivor discovers that the last human freedom is the ability to choose your response to any situation. If you want to understand why purpose is not a luxury but a survival necessity, this is the book.</p>
+      </div>
+      <div class="book-card fade-up">
+        <div class="book-category">Antifragility</div>
+        <h3>Antifragile</h3>
+        <p class="book-author">Nassim Nicholas Taleb</p>
+        <p class="book-note">Not just resilience: Taleb argues some systems actually get stronger under stress. This book rewired how I think about adversity, growth, and what it means to be truly prepared for an uncertain world.</p>
+      </div>
+      <div class="book-card fade-up">
+        <div class="book-category">Leadership</div>
+        <h3>Leaders Eat Last</h3>
+        <p class="book-author">Simon Sinek</p>
+        <p class="book-note">Why do some teams pull together when things get hard while others fall apart? Sinek goes deep into the biology and culture of trust. Required reading for any man who leads others.</p>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="rule" style="margin:5rem 0;"></div>
+
+    <!-- Heroic App -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;" class="fade-up">
+      <div>
+        <span class="label" style="margin-bottom:0.75rem;display:block;">Digital Tool</span>
+        <h2 class="display-md">The Heroic App</h2>
+        <p style="color:var(--white-dim);font-size:1.05rem;line-height:1.8;margin-bottom:1rem;">My coaching is built on the Heroic framework, and the Heroic app is the daily operating system that makes it real. It distills the wisdom of thousands of books into practical tools you can apply every single day: morning and evening bookend routines, habit tracking, Philosopher's Notes, and a growing community of people committed to living at their best.</p>
+        <p style="color:var(--white-dim);font-size:1.05rem;line-height:1.8;margin-bottom:1.5rem;">I recommend the Heroic app to every client I work with. It's where the work continues between sessions.</p>
+        <a href="https://www.heroic.us" target="_blank" rel="noopener" class="btn btn--outline">Explore Heroic</a>
+      </div>
+      <div class="testimonial" style="border-left-color:var(--red);">
+        <p class="testimonial__quote">"I would not have survived had it not been for Octavio's instruction to use the Heroic App throughout the day. I was literally pouring positivity into my mind and soul. This tactic sustained me, and it planted seeds of wisdom in my brain that started to germinate as soon as my crisis concluded."</p>
+        <p class="testimonial__name">Jennifer S.</p>
+        <p class="testimonial__role">Coaching Client</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section style="background:var(--black-mid);padding:6rem 0;text-align:center;">
+  <div class="container">
+    <span class="label" style="display:block;margin-bottom:1rem;">Want More?</span>
+    <h2 class="display-md">Put Knowledge Into Action</h2>
+    <p style="font-size:1.1rem;color:var(--white-dim);max-width:480px;margin:1rem auto 2.5rem;">Books and tools will take you far. But the fastest path to transformation is working with someone who has already made the journey. Let's talk about how to put what you're learning into real practice.</p>
+    <a href="book.html" class="btn btn--primary btn--lg">Book a Free Discovery Call</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="../images/logo-black.jpg" alt="Octavio Lorenzo Coaching" />
+        <p class="footer__tagline">Coaching for men, veterans, and leaders ready to reclaim their purpose, power, and performance.</p>
+      </div>
+      <div>
+        <p class="footer__col-title">Navigation</p>
+        <ul class="footer__links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="coaching.html">Coaching</a></li>
+          <li><a href="veterans.html">Veterans</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="book.html">Book a Call</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__col-title">Connect</p>
+        <ul class="footer__links">
+          <li><a href="https://www.linkedin.com/in/octaviolorenzo/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:octavio@octaviolorenzo.com">octavio@octaviolorenzo.com</a></li>
+          <li><a href="book.html">Book a Discovery Call</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2025 Octavio Lorenzo Coaching. All rights reserved.</span>
+      <span><a href="https://reachfitlife.com">ReachFitLife.com</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Veteran Coaching Programs | Octavio Lorenzo Coaching</title>
+  <meta name="description" content="The 12-Week Veteran Transition Program. Coaching for veterans navigating the shift from military service to civilian life. Built by a Navy veteran who has lived it." />
+  <link rel="stylesheet" href="../css/main.css" />
+  <style>
+    .vet-hero {
+      padding: calc(var(--nav-h) + 6rem) 0 6rem;
+      background:
+        radial-gradient(ellipse 70% 70% at 30% 50%, rgba(200,150,12,0.08) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 50% at 80% 30%, rgba(204,30,30,0.06) 0%, transparent 60%),
+        var(--black);
+      position: relative;
+    }
+    .vet-hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0.3;
+    }
+    .vet-hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .vet-stat-block {
+      background: var(--black-soft);
+      border: 1px solid rgba(200,150,12,0.2);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+    }
+    .vet-stat {
+      text-align: center;
+      padding: 1.5rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .vet-stat:last-child { border-bottom: none; }
+    .vet-stat-num {
+      font-family: var(--font-head);
+      font-weight: 900;
+      font-size: 3rem;
+      line-height: 1;
+      color: var(--gold);
+      display: block;
+    }
+    .vet-stat-label {
+      font-family: var(--font-head);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--white-dim);
+      margin-top: 0.4rem;
+      display: block;
+    }
+    .program-timeline {
+      position: relative;
+      padding-left: 3rem;
+    }
+    .program-timeline::before {
+      content: '';
+      position: absolute;
+      left: 0.75rem;
+      top: 0.5rem;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(var(--red), var(--gold), transparent);
+    }
+    .timeline-item {
+      position: relative;
+      margin-bottom: 3rem;
+    }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -2.4rem;
+      top: 0.35rem;
+      width: 12px;
+      height: 12px;
+      background: var(--red);
+      border-radius: 50%;
+      border: 2px solid var(--black);
+    }
+    .timeline-item h3 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.5rem;
+    }
+    .timeline-week {
+      font-family: var(--font-head);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.3rem;
+      display: block;
+    }
+    .timeline-item p { font-size: 0.95rem; color: var(--white-dim); line-height: 1.65; }
+
+    @media (max-width: 900px) {
+      .vet-hero-grid { grid-template-columns: 1fr; gap: 3rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="../index.html" class="nav__logo">
+      <img src="../images/logo-black.jpg" alt="Octavio Lorenzo Coaching" />
+    </a>
+    <ul class="nav__links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="coaching.html">Coaching</a></li>
+      <li><a href="veterans.html" class="active">Veterans</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="book.html" class="nav__cta">Book a Call</a></li>
+    </ul>
+    <button class="nav__hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<nav class="nav__mobile">
+  <a href="../index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="coaching.html">Coaching</a>
+  <a href="veterans.html">Veterans</a>
+  <a href="resources.html">Resources</a>
+  <a href="book.html">Book a Call</a>
+</nav>
+
+<!-- VETERAN HERO -->
+<section class="vet-hero">
+  <div class="container">
+    <div class="vet-hero-grid">
+      <div>
+        <span class="label">For Veterans</span>
+        <h1 class="display-xl" style="margin:0.75rem 0 1.25rem;">
+          The Mission<br>Doesn't End<br><span style="color:var(--gold);">At Discharge.</span>
+        </h1>
+        <p class="body-lg" style="color:var(--white-dim);margin-bottom:2rem;">The transition from military service to civilian life is one of the hardest things a veteran faces. Identity, purpose, structure, brotherhood: all of it changes at once. I've been there. I built this program because I know what it costs, and I know what it takes to come out the other side with clarity and direction.</p>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="book.html" class="btn btn--gold">Book a Discovery Call</a>
+          <a href="#program" class="btn btn--outline">See the Program</a>
+        </div>
+      </div>
+      <div>
+        <!-- ATLVets sunrise photo -->
+        <div style="border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:4/3;">
+          <img src="../images/photo-atlvets.jpg" alt="Octavio Lorenzo at ATLVets Spartan Race event" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block;" />
+          <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,8,8,0.6) 0%,transparent 50%);"></div>
+          <div style="position:absolute;bottom:1rem;left:1rem;background:rgba(8,8,8,0.85);padding:0.5rem 1rem;border-left:3px solid var(--gold);font-family:var(--font-head);font-size:0.7rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);">ATLVets &bull; Spartan Race Weekend</div>
+        </div>
+        <div class="vet-stat-block fade-up" style="margin-top:1.5rem;">
+          <div class="vet-stat">
+            <span class="vet-stat-num">6</span>
+            <span class="vet-stat-label">Years of Naval Service</span>
+          </div>
+          <div class="vet-stat">
+            <span class="vet-stat-num">12</span>
+            <span class="vet-stat-label">Week Transition Program</span>
+          </div>
+          <div class="vet-stat">
+            <span class="vet-stat-num">100%</span>
+            <span class="vet-stat-label">Veteran-Informed Approach</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FROM A VET -->
+<section class="section section--mid">
+  <div class="container">
+    <div style="max-width:760px;">
+      <span class="label">From One Veteran to Another</span>
+      <h2 class="display-md" style="margin:0.75rem 0 1.5rem;">I Know This Transition</h2>
+      <p style="font-size:1.1rem;color:var(--white-dim);line-height:1.8;margin-bottom:1.25rem;">When I left the Navy after six years as an electrical specialist, I carried all the discipline, structure, and purpose that service had given me. What I didn't have was a clear map for what came next. The civilian world doesn't operate on rank and mission. The brotherhood is different. The sense of belonging is harder to find.</p>
+      <p style="font-size:1.1rem;color:var(--white-dim);line-height:1.8;margin-bottom:1.25rem;">What I've learned since then, through years of personal work, Stoic philosophy, and the Heroic framework, is that the discipline you built in service is one of your greatest assets. The problem isn't that veterans lack what it takes. The problem is that nobody teaches us how to transfer it.</p>
+      <p style="font-size:1.1rem;color:var(--white-dim);line-height:1.8;margin-bottom:2rem;">That's what the 12-Week Veteran Transition Program is built to do.</p>
+      <div class="testimonial" style="border-left-color:var(--gold);">
+        <p class="testimonial__quote">"Octavio's calm confidence and Heroic presence inspired me and I left his workshop fired up, ready to start executing my Heroic protocol immediately. His Heroic Workshop was life-changing."</p>
+        <p class="testimonial__name">Rob Birch</p>
+        <p class="testimonial__role">U.S. Navy SEAL Officer &bull; Workshop Attendee</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAM -->
+<section class="section section--dark" id="program">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;">
+      <div>
+        <span class="label">The Program</span>
+        <h2 class="display-md" style="margin:0.75rem 0 1.5rem;">12-Week Veteran<br>Transition Program</h2>
+        <p style="font-size:1.05rem;color:var(--white-dim);line-height:1.8;margin-bottom:1.25rem;">A structured, 12-week coaching journey designed specifically for veterans moving from military service into a purposeful civilian life. This is not a reintegration checklist. It's a deep, systematic process of rebuilding your identity, clarifying your mission, and establishing the habits and community that will sustain you long-term.</p>
+        <p style="font-size:1.05rem;color:var(--white-dim);line-height:1.8;margin-bottom:2rem;">The program includes onboarding to establish your baseline and vision, 10 structured coaching sessions covering the pillars below, and a graduation and transition handoff to ongoing community resources for continued growth.</p>
+        <a href="book.html" class="btn btn--gold">Start Your Transition</a>
+      </div>
+      <div>
+        <div class="program-timeline fade-up">
+          <div class="timeline-item">
+            <span class="timeline-week">Onboarding</span>
+            <h3>Baseline & Vision</h3>
+            <p>Where are you right now? Where do you want to be? We establish your starting point, clarify your biggest challenges, and set the vision that will guide the next 12 weeks.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-week">Weeks 1 to 3</span>
+            <h3>Identity & Purpose</h3>
+            <p>Who are you now that the uniform is off? We do the core identity work: separating who you are from what you did, and building a civilian identity grounded in your deepest values.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-week">Weeks 4 to 6</span>
+            <h3>Energy & Performance</h3>
+            <p>The Heroic Big Three: optimize your sleep, movement, and nutrition so you have the physical foundation for everything else. Veterans know discipline. We apply it here.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-week">Weeks 7 to 9</span>
+            <h3>Relationships & Leadership</h3>
+            <p>Translate military leadership into civilian contexts. Rebuild or strengthen key relationships. Learn to communicate in environments where rank doesn't do the work for you.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-week">Weeks 10 to 11</span>
+            <h3>Mission & Momentum</h3>
+            <p>Clarify your next mission. Build the habits, routines, and accountability structures that will sustain your growth long after the program ends.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-week">Week 12</span>
+            <h3>Graduation & Handoff</h3>
+            <p>Celebrate your progress. Solidify your protocol. Transition into ongoing community and resources for continued growth. The mission continues.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VETERAN TESTIMONIALS -->
+<section class="section section--mid">
+  <div class="container">
+    <div class="section-header section-header--center">
+      <span class="label">From the Field</span>
+      <h2 class="display-md">Veterans Who Showed Up</h2>
+    </div>
+
+    <!-- Spartan team photo -->
+    <div style="border-radius:var(--radius);overflow:hidden;margin-bottom:2rem;position:relative;height:300px;">
+      <img src="../images/photo-spartan-team.jpg" alt="ATLVets Spartan Race team" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block;" />
+      <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,8,8,0.65) 0%,transparent 55%);"></div>
+      <div style="position:absolute;bottom:1.25rem;left:50%;transform:translateX(-50%);text-align:center;white-space:nowrap;">
+        <p style="font-family:var(--font-head);font-weight:900;font-size:1rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--white);">ATLVets &bull; Spartan Race Weekend &bull; Georgia International Horse Park</p>
+      </div>
+    </div>
+
+    <div class="grid-2" style="gap:1.5rem;">
+      <div class="testimonial fade-up" style="border-left-color:var(--gold);">
+        <p class="testimonial__quote">"Octavio is knowledgeable, professional, and genuinely cares. I learned a lot about what I can do to level up. The workshop delivered practical tools and strategies."</p>
+        <p class="testimonial__name">Adam P.</p>
+        <p class="testimonial__role">U.S. Coast Guard Commander &bull; Workshop Attendee</p>
+      </div>
+      <div class="testimonial fade-up" style="border-left-color:var(--gold);">
+        <p class="testimonial__quote">"Octavio's workshop was illuminating. His Heroic story and message made me a better person. His compassion, intellect, and strength make him a great instructor."</p>
+        <p class="testimonial__name">Jason V.</p>
+        <p class="testimonial__role">U.S. Army &bull; Workshop Attendee</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="background:var(--black);padding:8rem 0;text-align:center;">
+  <div class="container">
+    <span class="label" style="display:block;margin-bottom:1rem;">Ready to Find Your Next Mission?</span>
+    <h2 class="display-lg">Let's Talk,<br><span style="color:var(--gold);">Veteran to Veteran.</span></h2>
+    <p style="font-size:1.1rem;color:var(--white-dim);max-width:480px;margin:1rem auto 2.5rem;">Book a free 30-minute discovery call. No pitch. No pressure. Just a real conversation about where you are and where you want to go.</p>
+    <a href="book.html" class="btn btn--gold btn--lg">Book Your Free Discovery Call</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="../images/logo-black.jpg" alt="Octavio Lorenzo Coaching" />
+        <p class="footer__tagline">Coaching for men, veterans, and leaders ready to reclaim their purpose, power, and performance.</p>
+      </div>
+      <div>
+        <p class="footer__col-title">Navigation</p>
+        <ul class="footer__links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="coaching.html">Coaching</a></li>
+          <li><a href="veterans.html">Veterans</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="book.html">Book a Call</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__col-title">Connect</p>
+        <ul class="footer__links">
+          <li><a href="https://www.linkedin.com/in/octaviolorenzo/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:octavio@octaviolorenzo.com">octavio@octaviolorenzo.com</a></li>
+          <li><a href="book.html">Book a Discovery Call</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2025 Octavio Lorenzo Coaching. All rights reserved.</span>
+      <span><a href="https://reachfitlife.com">ReachFitLife.com</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

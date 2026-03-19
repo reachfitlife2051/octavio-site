@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coaching Services | Octavio Lorenzo Coaching</title>
+  <meta name="description" content="1:1 Coaching, Group Programs, Heroic Workshop, and Communications Intensives for men, veterans, and leaders. Grounded in Stoic philosophy and performance psychology." />
+  <link rel="stylesheet" href="../css/main.css" />
+  <style>
+    .offer-block {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 4rem;
+      align-items: start;
+      padding: 5rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .offer-block:last-child { border-bottom: none; }
+    .offer-block.reversed { direction: rtl; }
+    .offer-block.reversed > * { direction: ltr; }
+    .offer-num {
+      font-family: var(--font-head);
+      font-weight: 900;
+      font-size: 6rem;
+      line-height: 1;
+      color: rgba(204,30,30,0.12);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+    .offer-label {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .offer-content h2 {
+      font-family: var(--font-head);
+      font-weight: 800;
+      font-size: clamp(2rem, 4vw, 3rem);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      line-height: 1;
+      margin: 0.5rem 0 1.5rem;
+    }
+    .offer-content p {
+      font-size: 1.05rem;
+      color: var(--white-dim);
+      line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+    .offer-content p strong { color: var(--white); }
+    .offer-details {
+      margin: 2rem 0;
+    }
+    .offer-details h3 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .offer-details ul {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .offer-details li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      font-size: 0.95rem;
+      color: var(--white-dim);
+    }
+    .offer-details li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--red);
+      margin-top: 0.4rem;
+      flex-shrink: 0;
+    }
+    .offer-who {
+      background: rgba(200,150,12,0.06);
+      border: 1px solid rgba(200,150,12,0.15);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .offer-who h3 {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+    .offer-who p { font-size: 0.95rem; color: var(--white-dim); margin: 0; }
+    @media (max-width: 900px) {
+      .offer-block { grid-template-columns: 1fr; gap: 2rem; }
+      .offer-block.reversed { direction: ltr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="../index.html" class="nav__logo">
+      <img src="../images/logo-black.jpg" alt="Octavio Lorenzo Coaching" />
+    </a>
+    <ul class="nav__links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="coaching.html" class="active">Coaching</a></li>
+      <li><a href="veterans.html">Veterans</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="book.html" class="nav__cta">Book a Call</a></li>
+    </ul>
+    <button class="nav__hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<nav class="nav__mobile">
+  <a href="../index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="coaching.html">Coaching</a>
+  <a href="veterans.html">Veterans</a>
+  <a href="resources.html">Resources</a>
+  <a href="book.html">Book a Call</a>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <span class="label">Coaching Services</span>
+    <h1 class="display-lg" style="margin-top:0.75rem;">Choose Your<br><span style="color:var(--red);">Path Forward</span></h1>
+    <p class="body-lg" style="color:var(--white-dim);max-width:560px;margin:1.25rem auto 0;">Every program is built on the same foundation: Stoic philosophy, performance psychology, and a coach who has done the work himself.</p>
+  </div>
+</div>
+
+<!-- Stage photo banner -->
+<div style="width:100%;height:340px;overflow:hidden;position:relative;">
+  <img src="../images/photo-stage.jpg" alt="Octavio Lorenzo on stage" style="width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block;filter:brightness(0.75);" />
+  <div style="position:absolute;inset:0;background:linear-gradient(0deg,var(--black) 0%,transparent 50%,rgba(8,8,8,0.4) 100%);"></div>
+  <div style="position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);text-align:center;">
+    <p style="font-family:var(--font-head);font-weight:900;font-size:clamp(1.2rem,3vw,2rem);text-transform:uppercase;letter-spacing:0.05em;color:var(--white);text-shadow:0 2px 8px rgba(0,0,0,0.6);">Activate Your Heroic Potential</p>
+    <p style="font-family:var(--font-head);font-size:0.75rem;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-top:0.4rem;">Heroic Summit &bull; Atlanta, GA</p>
+  </div>
+</div>
+
+<section class="section section--dark">
+  <div class="container">
+
+    <!-- 1:1 Coaching -->
+    <div class="offer-block fade-up">
+      <div>
+        <span class="offer-num">01</span>
+        <span class="offer-label">Most Personal</span>
+      </div>
+      <div class="offer-content">
+        <h2>1:1 Coaching</h2>
+        <p>This is the deepest work. One-on-one sessions tailored entirely to you: your goals, your timeline, your obstacles. <strong>No generic programs. No cookie-cutter plans.</strong> Just a coach who will meet you where you are, hold you accountable to where you're going, and be honest with you when you need it most.</p>
+        <p>We work through identity, habits, purpose, relationships, and performance using a combination of Heroic coaching tools, Stoic principles, and evidence-based performance psychology. Between sessions, you get ongoing support and accountability that keeps you moving forward.</p>
+        <div class="offer-who">
+          <h3>Best For</h3>
+          <p>Men who are serious about change and want personalized, one-on-one guidance. Veterans navigating transition. Leaders who want their outer performance to match their inner integrity.</p>
+        </div>
+        <div class="offer-details">
+          <h3>What's Included</h3>
+          <ul>
+            <li>Weekly 60-minute coaching sessions (virtual or in-person)</li>
+            <li>Personalized goals and action plan</li>
+            <li>Heroic habit and identity framework</li>
+            <li>Ongoing email/message support between sessions</li>
+            <li>Access to curated resources and tools</li>
+            <li>Accountability check-ins</li>
+          </ul>
+        </div>
+        <a href="book.html" class="btn btn--primary">Book a Discovery Call</a>
+      </div>
+    </div>
+
+    <!-- Group Programs -->
+    <div class="offer-block reversed fade-up">
+      <div>
+        <span class="offer-num">02</span>
+        <span class="offer-label">Brotherhood</span>
+      </div>
+      <div class="offer-content">
+        <h2>Group Programs</h2>
+        <p>You were never meant to do this alone. <strong>The group format multiplies your growth</strong> by surrounding you with other men who are committed to the same work. You learn from each other's breakthroughs and struggles, build real accountability partnerships, and discover that your challenges are more common than you think.</p>
+        <p>Small cohorts (typically 6 to 12 participants) move through structured themes together while receiving personalized attention within the group setting. The combination of shared experience and individual coaching is uniquely powerful.</p>
+        <div class="offer-who">
+          <h3>Best For</h3>
+          <p>Men who thrive in community, those who want the accountability of a group while still receiving expert coaching, and anyone looking to build authentic brotherhood with other growth-focused men.</p>
+        </div>
+        <div class="offer-details">
+          <h3>What's Included</h3>
+          <ul>
+            <li>Weekly group coaching calls (90 minutes)</li>
+            <li>Rotating monthly themes and skill-building</li>
+            <li>Accountability partnerships within the group</li>
+            <li>Weekly mission challenges</li>
+            <li>Integration journal prompts and AM/PM bookend protocols</li>
+            <li>Private group community access</li>
+          </ul>
+        </div>
+        <a href="book.html" class="btn btn--primary">Book a Discovery Call</a>
+      </div>
+    </div>
+
+    <!-- Heroic Workshop -->
+    <div class="offer-block fade-up">
+      <div>
+        <span class="offer-num">03</span>
+        <span class="offer-label">Transformational</span>
+      </div>
+      <div class="offer-content">
+        <h2>Heroic Workshop</h2>
+        <p>The Heroic Workshop is a high-impact, immersive experience built around Brian Johnson's Heroic framework: the integration of ancient wisdom, modern science, and practical tools for peak performance and a life well-lived. <strong>People walk in stuck and walk out fired up.</strong></p>
+        <p>Available as a half-day or full-day experience for individuals, organizations, corporate teams, and community groups. The workshop equips participants with an immediate, actionable protocol for their energy, work, and relationships, and they leave with a plan they can execute that same day.</p>
+        <div class="offer-who">
+          <h3>Best For</h3>
+          <p>Individuals ready for an intensive breakthrough. Organizations looking for a transformational team development experience. Community groups, veteran organizations, and leadership programs.</p>
+        </div>
+        <div class="offer-details">
+          <h3>What Attendees Say</h3>
+          <ul>
+            <li>"An absolute game-changer." &mdash; Jennifer J., Motivational Speaker</li>
+            <li>"Life-changing. Left fired up and ready to execute." &mdash; Rob Birch, Navy SEAL Officer</li>
+            <li>"This is what is needed in the world." &mdash; Jenny S., Psychologist</li>
+            <li>"Outstanding. Knowledgeable, professional, genuinely cares." &mdash; Adam P., Coast Guard Commander</li>
+          </ul>
+        </div>
+        <a href="book.html" class="btn btn--primary">Inquire About a Workshop</a>
+      </div>
+    </div>
+
+    <!-- Workshop room photo -->
+    <div style="margin:1rem 0 2rem;border-radius:var(--radius);overflow:hidden;position:relative;height:320px;">
+      <img src="../images/photo-workshop-full.jpg" alt="Heroic Workshop in session" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block;filter:brightness(0.8);" />
+      <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,8,0.5),transparent);"></div>
+      <div style="position:absolute;bottom:1.5rem;left:2rem;">
+        <p style="font-family:var(--font-head);font-weight:700;font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);">Heroic Summit &bull; Live Workshop</p>
+      </div>
+    </div>
+
+    <!-- Theory Practice Mastery editorial -->
+    <div style="margin:2rem 0;border-radius:var(--radius);overflow:hidden;position:relative;height:280px;">
+      <img src="../images/photo-shirt-back.jpg" alt="Theory Practice Mastery Together Today" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;filter:brightness(0.85);" />
+      <div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,8,8,0.7) 0%,transparent 60%);"></div>
+      <div style="position:absolute;bottom:1.5rem;left:50%;transform:translateX(-50%);text-align:center;white-space:nowrap;">
+        <p style="font-family:var(--font-head);font-weight:900;font-size:1.1rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--white);">Theory. Practice. Mastery. Together. Today.</p>
+      </div>
+    </div>
+
+    <!-- Communications Intensive -->
+    <div class="offer-block reversed fade-up">
+      <div>
+        <span class="offer-num">04</span>
+        <span class="offer-label">Leadership</span>
+      </div>
+      <div class="offer-content">
+        <h2>Communications Intensive</h2>
+        <p>Most leadership problems are communication problems. The Communications Intensive is a specialized program for <strong>leaders and teams who want to stop talking past each other</strong> and start building the kind of trust and clarity that drives real results.</p>
+        <p>Whether you're leading a team, navigating a high-conflict relationship, or simply want to communicate with more authority and presence, this intensive will transform how you show up in every conversation that matters.</p>
+        <div class="offer-who">
+          <h3>Best For</h3>
+          <p>Executives and managers who want to lead with more clarity and impact. Teams struggling with communication breakdowns. Anyone who wants to communicate with greater presence, directness, and authenticity.</p>
+        </div>
+        <div class="offer-details">
+          <h3>Core Focus Areas</h3>
+          <ul>
+            <li>Communicating with authority and presence</li>
+            <li>Constructive conflict and difficult conversations</li>
+            <li>Building trust and psychological safety on teams</li>
+            <li>Public speaking and persuasive communication</li>
+            <li>Listening as a leadership tool</li>
+            <li>Navigating high-stakes communications</li>
+          </ul>
+        </div>
+        <a href="book.html" class="btn btn--primary">Book a Discovery Call</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section class="section section--mid" style="text-align:center;">
+  <div class="container">
+    <span class="label" style="display:block;margin-bottom:1rem;">Not Sure Where to Start?</span>
+    <h2 class="display-md">Let's Figure It Out Together</h2>
+    <p style="font-size:1.1rem;color:var(--white-dim);max-width:500px;margin:1rem auto 2.5rem;">Book a free 30-minute discovery call. We'll talk about where you are, what you need, and which path makes the most sense for you. No pitch. Just a real conversation.</p>
+    <a href="book.html" class="btn btn--primary btn--lg">Book Your Free Discovery Call</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="../images/logo-black.jpg" alt="Octavio Lorenzo Coaching" />
+        <p class="footer__tagline">Coaching for men, veterans, and leaders ready to reclaim their purpose, power, and performance.</p>
+      </div>
+      <div>
+        <p class="footer__col-title">Navigation</p>
+        <ul class="footer__links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="coaching.html">Coaching</a></li>
+          <li><a href="veterans.html">Veterans</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="book.html">Book a Call</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__col-title">Connect</p>
+        <ul class="footer__links">
+          <li><a href="https://www.linkedin.com/in/octaviolorenzo/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:octavio@octaviolorenzo.com">octavio@octaviolorenzo.com</a></li>
+          <li><a href="book.html">Book a Discovery Call</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2025 Octavio Lorenzo Coaching. All rights reserved.</span>
+      <span><a href="https://reachfitlife.com">ReachFitLife.com</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
